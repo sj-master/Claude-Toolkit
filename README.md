@@ -1,92 +1,86 @@
-# Claude-Toolkit
-Master Claude for real work — prompt frameworks, reusable templates, workflow systems, automation playbooks, and hands-on courses for developers, builders, and AI pros. Built by PHX Academy.
-
-# 🔥 Claude Toolkit
+# Claude Toolkit
 
 **Stop prompting. Start engineering with AI.**
 
-A comprehensive, production-ready resource for mastering Claude — for developers, engineers,
-entrepreneurs, creators, and AI professionals who want to use Claude efficiently in real-world workflows.
+Prompt frameworks, workflow systems, and templates for using Claude on real
+work — built and used in production, not collected from the internet.
 
-Inside you'll find carefully crafted prompts, reusable templates, workflow systems, automation guides,
-best practices, project examples, documentation, AI engineering techniques, and practical resources for
-building with Claude.
+Built by **PHX Academy**.
 
-> Built by **PHX Academy** — helping people master AI through practical education, modern workflows, and hands-on learning.
+---
+
+## What is here today
+
+| | |
+|---|---|
+| [`frameworks/`](frameworks/) | The COCDR framework — Context, Objective, Constraints, Deliverables, Review |
+| [`prompts/`](prompts/) | Working prompts, organised by task |
+| [`workflows/`](workflows/) | End-to-end processes: build, debug, document, ship |
+
+<!--
+  Everything listed above must exist before this README is pushed.
+  A README that promises folders which are not there is the fastest way to
+  lose a reader — they click, get a 404, and do not come back.
+-->
+
+## Planned
+
+Not built yet, listed so you know the direction:
+
+- `templates/` — READMEs, ADRs, runbooks, SOPs
+- `cheatsheets/` — quick references
+- `courses/` — structured learning paths
+- `examples/` — annotated real projects
 
 ---
 
 ## Why this exists
 
-Most "prompt packs" hand you text to paste. This toolkit teaches a **repeatable methodology** you can
-apply to any project — so you work faster, think more clearly, and build with confidence.
+Most "prompt packs" hand you text to paste. Paste it at a different problem and
+it stops working, because you were given an output rather than a method.
 
----
+This teaches a repeatable structure you can apply to anything:
 
-## What's included
+```
+CONTEXT      what the model needs to know
+OBJECTIVE    what "done" looks like
+CONSTRAINTS  what it must not do
+DELIVERABLES the exact artifacts you want back
+REVIEW       how you will judge the result
+```
 
-| Area | What you get |
-|------|--------------|
-| **Prompt Engineering** | Frameworks (Context → Objective → Constraints → Deliverables → Review) — not "magic prompts." |
-| **Prompt Library** | Ready-to-use prompts organized by profession and task. |
-| **Workflow Systems** | End-to-end flows for building, debugging, shipping, and documenting. |
-| **AI Coding & Debugging** | Practical guides for real development with Claude. |
-| **Docs & Writing Templates** | READMEs, ADRs, runbooks, SOPs, guides. |
-| **Business & Productivity** | Operational workflows and playbooks. |
-| **Automation Playbooks** | Repeatable, hands-off processes. |
-| **Research & Analysis** | Techniques for gathering and structuring information. |
-| **Cheat Sheets** | Quick references for prompting, Git, APIs, and Claude workflows. |
-| **Courses & Learning Paths** | Structured curriculum from beginner to professional. |
-| **Community Resources** | Contributed prompts, patterns, and examples. |
-
----
-
-## Who it's for
-
-Whether you're learning Claude for the first time or integrating it into professional software
-engineering, business operations, or content creation, this toolkit gives you practical, organized
-resources to help you build with confidence.
-
-- 🧑‍💻 **Developers & engineers** — code, debug, architect, and ship with Claude.
-- 🚀 **Founders & builders** — move from idea to product without a big team.
-- ✍️ **Writers & creators** — documentation, content, and clear communication.
-- 🤖 **AI professionals** — prompt engineering, agents, evaluation, and automation.
+Most bad AI output is a missing CONSTRAINT or an unstated REVIEW criterion —
+not a missing magic word.
 
 ---
 
 ## Quick start
 
-1. **Browse** the folders below and open any resource — everything is plain markdown.
-2. **Copy** a prompt or template into Claude.
-3. **Level up:** paste the **PHX Operator Prompt** into a Claude Project to make Claude work like a senior engineer.
+1. Open [`frameworks/COCDR.md`](frameworks/COCDR.md) — ten minutes, and it
+   changes how you write every prompt after it.
+2. Take a prompt from [`prompts/`](prompts/) and adapt it to your project.
+3. Read a workflow in [`workflows/`](workflows/) for a full worked process.
 
 ---
 
-## Repository structure
+## Related
 
-```
-claude-toolkit/
-├── prompts/            # Prompt library, organized by profession + task
-├── frameworks/         # Prompt-engineering frameworks
-├── workflows/          # End-to-end workflow systems
-├── templates/          # Docs, ADRs, SOPs, READMEs
-├── guides/             # Coding, debugging, setup, automation
-├── cheatsheets/        # Quick references
-├── courses/            # Learning paths (PHX Academy)
-├── examples/           # Real project examples
-└── README.md
-```
+- **[repo-release-kit](https://github.com/sj-master/repo-release-kit)** —
+  audit, document, version and release any repository properly.
+- **[phx-project-template](https://github.com/sj-master/phx-project-template)** —
+  one-command scaffolder and repo standard.
 
 ---
 
 ## Contributing
 
-Contributions are welcome — prompts, templates, workflows, and fixes. Open an issue or a pull request.
+Prompts, workflows and fixes welcome. If you submit a prompt, say what you used
+it for and what it produced — an untested prompt is a guess.
 
 ## License
 
-MIT — free to use and adapt. Attribution appreciated.
+MIT — see [LICENSE](LICENSE). Use it, fork it, adapt it. Attribution welcome.
 
 ---
 
-<sub>Built by <b>PHX Academy</b> · © 2026 Skyler J. Jones · Master AI through practical education, modern workflows, and hands-on learning.</sub>
+© 2026 Skyler J. Jones · PHX Academy
